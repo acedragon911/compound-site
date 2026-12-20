@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 200">
+  <path d="M9 163l76-34 76 34v7l-76 30-76-30Z" fill="#5ab99d"/>
+  <path d="M9 163l76-34 76 34-76 30Z" fill="#98df85"/>
+  <defs>
+    <g id="floor">
+      <path d="M31 0l74 27v28L31 28Z" fill="#fff0c2"/>
+      <path d="M105 27l29-13v28l-29 13Z" fill="#eca662"/>
+      <path d="M37 6l9 3v25l-9-3zm23 9 9 3v24l-9-3zm23 8 9 3v24l-9-3z" fill="#288f99"/>
+      <path d="M48 10l8 3v10l-8-3zm23 9 8 3v10l-8-3zm23 8 8 3v10l-8-3Z" fill="#317297"/>
+      <path d="M27 25l78 28 33-15v6l-33 15-78-28Z" fill="#ff7750"/>
+    </g>
+  </defs>
+  <use href="#floor" y="120"/>
+  <use href="#floor" y="91"/>
+  <path d="M24 91l32-13 83 26-34 16Z" fill="#ff9372"/>
+  <path d="M24 91l81 29 34-16v8l-34 16-81-29Z" fill="#ea5642"/>
+  <path d="M36 118v40m22-31v40m22-32v40m22-32v40" stroke="#fff8ce" stroke-width="4"/>
+  <path d="M127 156V78" stroke="#236a83" stroke-width="4"/>
+  <rect x="108" y="62" width="38" height="31" rx="9" fill="#157884" stroke="#ffdf74" stroke-width="4"/>
+  <path d="M118 86V71l9 9 9-9v15" stroke="#fffbe1" stroke-width="4" fill="none"/>
+</svg>

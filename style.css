@@ -201,18 +201,44 @@ button[aria-pressed=false] small, .weather > button[aria-pressed=false] + .forec
 #tiers { padding-block: clamp(56px, 6vw, 90px); text-align: center; }
 .tier-intro, .tier-note { color: var(--body); margin-inline: auto; text-wrap: balance; }
 .tier-intro { max-width: 58ch; font-size: clamp(1rem, 1.4vw, 1.125rem); margin-top: 18px; }
-.buildings { display: flex; justify-content: center; flex-wrap: wrap; align-items: end; margin: 32px auto; gap: 20px 2%; }
-figure { width: 31%; margin: 0; }
-figure img { width: 94%; max-width: 156px; margin: auto; }
-figcaption { margin-top: 8px; font: 850 1rem var(--rounded); letter-spacing: -.02em; }
-.ladder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 18px auto; max-width: 980px; }
-.ladder div {
-  display: flex; align-items: center; justify-content: space-around; padding: 10px 2px; border-radius: 14px;
-  background: #dcf4ed; font: 850 1rem var(--rounded);
+.crown {
+  margin: 32px auto; border-radius: 30px; padding: 20px 20px 28px;
+  background: url(art/crown-sky.svg) center 28% / 120% auto no-repeat, linear-gradient(#c1eefc, #fff7cb);
 }
-.ladder div:last-child { background: #ffdf82; }
-dd { margin: 0; color: #005956; }
+.crown img { width: 112px; margin: 0 auto 16px; filter: drop-shadow(0 8px 8px #267e8b24); }
+.badge, .buildings span {
+  display: inline-block; padding: 6px 14px; background: #ffdd76; border-radius: 30px;
+  font: 850 1rem/1.1 var(--rounded);
+}
+.crown h3 { font-size: clamp(1.6rem, 3vw, 2.6rem); margin-block: 10px; }
+.crown p:last-child { max-width: 48ch; text-wrap: pretty; }
+.crown strong { white-space: nowrap; }
+.buildings {
+  list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px 6px;
+  padding: 0; margin: 24px auto 32px;
+}
+.buildings li { display: flex; flex-direction: column; align-items: center; justify-content: end; }
+.buildings img { width: 100%; max-width: 132px; }
+.buildings span { background: #d5f3ec; margin: 10px auto 6px; min-width: 3.25em; }
+.buildings h3 { font-size: clamp(.92rem, 3.9vw, 1.15rem); margin-bottom: 6px; white-space: nowrap; }
+.buildings p { font-size: .875rem; color: var(--body); display: flex; justify-content: space-between; width: min(95%, 6.1em); }
+.buildings b { color: var(--ink); }
+.buildings p:first-of-type b { color: var(--sea); }
 .tier-note { max-width: 72ch; font-size: .95rem; }
+@media (min-width: 650px) {
+  .crown {
+    display: flex; justify-content: center; align-items: center; gap: 5%; text-align: left;
+    background-size: 100% auto, cover; padding: 24px 6%;
+  }
+  .crown img { width: min(26%, 180px); margin: 0; }
+  .crown p:last-child { font-size: 1.1rem; }
+  .buildings p { font-size: 1rem; }
+}
+@media (min-width: 1050px) {
+  .buildings { grid-template-columns: repeat(9, 1fr); margin-bottom: 42px; }
+  .buildings h3 { font-size: clamp(.95rem, 1.35vw, 1.17rem); }
+  .buildings p { font-size: clamp(.875rem, 1.15vw, 1rem); }
+}
 #rules { background: #e0f6f2; padding-block: clamp(42px, 5vw, 80px); text-align: center; }
 .pledges { display: grid; gap: 14px; text-align: left; margin-top: 28px; }
 .pledges div { border-radius: 20px; padding: 18px 16px 18px 60px; position: relative; background: var(--paper); }
@@ -221,16 +247,8 @@ dd { margin: 0; color: #005956; }
 .pledges p { color: var(--body); margin-top: 6px; font-size: .95rem; text-wrap: pretty; }
 @media (min-width: 600px) {
   .pledges { grid-template-columns: repeat(2, 1fr); }
-  figure { width: 18%; position: relative; }
-  figcaption { font-size: clamp(1.03rem, 2vw, 1.55rem); }
-  .ladder { grid-template-columns: repeat(9, 1fr); }
-  .ladder div { flex-direction: column; gap: 6px; font-size: clamp(1rem, 1.6vw, 1.2rem); }
 }
 @media (min-width: 1024px) {
-  .buildings { margin-block: 42px; }
-  figure + figure::before {
-    content: ""; position: absolute; bottom: 82px; left: -19%; width: 27%; border-top: 4px dotted #addcd5;
-  }
   .pledges { grid-template-columns: repeat(4, 1fr); }
   .pledges div { padding: clamp(18px, 1.6vw, 24px); }
   .pledges svg { position: static; margin-bottom: 10px; }

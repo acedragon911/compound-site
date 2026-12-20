@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 200">
+  <path d="M9 163l76-34 76 34v7l-76 30-76-30Z" fill="#328e9b"/>
+  <path d="M9 163l76-34 76 34-76 30Z" fill="#74d9ca"/>
+  <defs>
+    <g id="wing">
+      <path d="M24 122l27-13 21 9v52l-22 9-26-12Z" fill="#ffea92"/>
+      <path d="M50 132l22-10v48l-22 9Z" fill="#dc8b36"/>
+      <path d="M24 122l26 10 22-10-10-13-25-1Z" fill="#2ca89e"/>
+      <path d="M23 121l27 10 22-10v7l-22 10-27-10Z" fill="#ffbb30"/>
+      <path d="M29 136l4 2v22l-4-2zm8 4 4 2v22l-4-2Z" fill="#20868d"/>
+      <path d="M34 89l18 7v29l-18-7Z" fill="#fff5ba"/>
+      <path d="M52 96l19-8v29l-19 8Z" fill="#ed982a"/>
+      <path d="M30 88l22-36 22 36-22 10Z" fill="#ffc135"/>
+      <path d="M52 52l22 36-22 10Z" fill="#db7726"/>
+      <path d="M39 99l5 2v13l-5-2Z" fill="#176e80"/>
+      <circle cx="52" cy="56" r="4" fill="#ffdb56"/>
+    </g>
+    <path id="spark" fill="#fda51e" d="M0-14Q2-2 11 0 2 2 0 14-2 2-11 0-2-2 0-14Z"/>
+  </defs>
+  <use href="#wing"/>
+  <use href="#wing" transform="translate(170) scale(-1 1)"/>
+  <path fill="#ffdd66" d="M60 86l25 11v82l-25-10Z"/>
+  <path fill="#ed9a2c" d="M85 97l25-11v83l-25 10Z"/>
+  <path fill="#2f9d9c" d="M55 85l13-20h34l13 20-30 13Z"/>
+  <path fill="#fff3ab" d="M55 84l30 12 30-12v8l-30 12-30-12Z"/>
+  <path fill="#ffdd66" d="M68 52l17 7 17-7v23l-17 7-17-7Z"/>
+  <path fill="#d98226" d="M85 59l17-7v23l-17 7Z"/>
+  <path fill="#ffbd2f" d="M62 51l23-38 23 38-23 11Z"/>
+  <path fill="#ffeb81" d="M62 51l23-38v49Z"/>
+  <path fill="#fff7da" d="M62 51l23 10 23-10v5l-23 10-23-10Z"/>
+  <path d="M85 22V4" stroke="#bc7121" stroke-width="3"/>
+  <path fill="#ff6d4a" d="M86 4l22 5-22 6Z"/>
+  <path fill="#186479" d="M67 104l5 2v29l-5-2zm10 4 5 2v29l-5-2zm11 2 5-2v29l-5 2zm10-4 5-2v29l-5 2Z"/>
+  <path fill="#fff7da" d="M54 132l31 13 31-13v8l-31 13-31-13Z"/>
+  <path fill="#ffec86" d="M54 140l31 13v32l-31-13Z"/>
+  <path fill="#e79029" d="M85 153l31-13v32l-31 13Z"/>
+  <path fill="#1c6475" d="M61 175v-12q0-17 9-13 9 4 9 17v16Z"/>
+  <path fill="#fff5b1" d="M92 156l5-2v18l-5 2zm10-4 5-2v18l-5 2Z"/>
+  <use href="#spark" x="24" y="58"/>
+  <use href="#spark" x="136" y="30"/>
+  <use href="#spark" transform="translate(152 49) scale(.55)"/>
+  <use href="#spark" transform="translate(39 38) scale(.5)"/>
+</svg>

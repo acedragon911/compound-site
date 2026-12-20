@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="https://acedragon911.github.io/compound-site/share.png">
   <meta name="twitter:image:alt" content="Compound’s island city and skiing snowman against a sunny harbor.">
   <link rel="icon" href="art/skier.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script src="tour.js?v=2" defer></script>
 </head>
 <body>
@@ -134,28 +134,82 @@
 
     <section id="tiers" class="wrap" aria-labelledby="tiers-title">
       <p class="label">Property tiers</p>
-      <h2 id="tiers-title">From duplex to landmark</h2>
-      <p class="tier-intro">Every deed starts at F. A duplicate gives you a shard. Three shards lift you one tier closer to an SSS landmark.</p>
-      <div class="buildings">
-        <figure><img src="art/deed.svg" width="170" height="126" alt=""><figcaption>Duplex</figcaption></figure>
-        <figure><img src="art/condo.svg" width="170" height="200" alt=""><figcaption>Condo</figcaption></figure>
-        <figure><img src="art/hotel.svg" width="170" height="200" alt=""><figcaption>Hotel</figcaption></figure>
-        <figure><img src="art/skyscraper.svg" width="170" height="200" alt=""><figcaption>Skyscraper</figcaption></figure>
-        <figure><img src="art/landmark.svg" width="170" height="200" alt=""><figcaption>Landmark</figcaption></figure>
+      <h2 id="tiers-title">From farmland to citadel</h2>
+      <div class="crown">
+        <img src="art/citadel.svg" width="170" height="200" alt="A golden citadel with twin spires, a red flag and sea-green roofs.">
+        <div>
+          <p class="badge">SSS+ Citadel</p>
+          <h3>The $100M waterfront</h3>
+          <p>An SSS+ Citadel earns <strong>55× base rent</strong> and opens Crown Bay, where Skybridge Arch has a starting book value of <strong>$100M</strong>.</p>
+        </div>
       </div>
-      <h3>Rent by tier</h3>
-      <dl class="ladder">
-        <div><dt>F</dt><dd>1×</dd></div>
-        <div><dt>E</dt><dd>1.55×</dd></div>
-        <div><dt>D</dt><dd>2.4×</dd></div>
-        <div><dt>C</dt><dd>3.7×</dd></div>
-        <div><dt>B</dt><dd>5.8×</dd></div>
-        <div><dt>A</dt><dd>9×</dd></div>
-        <div><dt>S</dt><dd>14×</dd></div>
-        <div><dt>SS</dt><dd>22×</dd></div>
-        <div><dt>SSS</dt><dd>34×</dd></div>
-      </dl>
-      <p class="tier-note">Each tier multiplies the lot’s base rent and book value. Even a landmark has bills. At SSS, taxes, maintenance and the mortgage take 25% of rent before bonuses.</p>
+      <p class="tier-intro">Every deed starts at F. Each duplicate gives you a shard. Every three shards take you up a tier, all the way to SSS+.</p>
+      <ol class="buildings">
+        <li>
+          <img src="art/farmland.svg" width="170" height="200" alt="">
+          <span>F</span>
+          <h3>Farmland</h3>
+          <p>Rent <b>1×</b></p>
+          <p>Bills <b>98%</b></p>
+        </li>
+        <li>
+          <img src="art/house.svg" width="170" height="200" alt="">
+          <span>E</span>
+          <h3>House</h3>
+          <p>Rent <b>1.55×</b></p>
+          <p>Bills <b>84%</b></p>
+        </li>
+        <li>
+          <img src="art/deed.svg" width="170" height="126" alt="">
+          <span>D</span>
+          <h3>Duplex</h3>
+          <p>Rent <b>2.4×</b></p>
+          <p>Bills <b>66%</b></p>
+        </li>
+        <li>
+          <img src="art/condo.svg" width="170" height="200" alt="">
+          <span>C</span>
+          <h3>Condo</h3>
+          <p>Rent <b>3.7×</b></p>
+          <p>Bills <b>54%</b></p>
+        </li>
+        <li>
+          <img src="art/motel.svg" width="170" height="200" alt="">
+          <span>B</span>
+          <h3>Motel</h3>
+          <p>Rent <b>5.8×</b></p>
+          <p>Bills <b>44%</b></p>
+        </li>
+        <li>
+          <img src="art/commercial.svg" width="170" height="200" alt="">
+          <span>A</span>
+          <h3>Commercial</h3>
+          <p>Rent <b>9×</b></p>
+          <p>Bills <b>37%</b></p>
+        </li>
+        <li>
+          <img src="art/hotel.svg" width="170" height="200" alt="">
+          <span>S</span>
+          <h3>Luxury Hotel</h3>
+          <p>Rent <b>14×</b></p>
+          <p>Bills <b>33%</b></p>
+        </li>
+        <li>
+          <img src="art/skyscraper.svg" width="170" height="200" alt="">
+          <span>SS</span>
+          <h3>Skyscraper</h3>
+          <p>Rent <b>22×</b></p>
+          <p>Bills <b>29%</b></p>
+        </li>
+        <li>
+          <img src="art/landmark.svg" width="170" height="200" alt="">
+          <span>SSS</span>
+          <h3>Landmark</h3>
+          <p>Rent <b>34×</b></p>
+          <p>Bills <b>25%</b></p>
+        </li>
+      </ol>
+      <p class="tier-note">Each tier multiplies base rent and book value. Bills take a share of rent before bonuses to cover taxes, maintenance and the mortgage. Condos also pay extra upkeep and HOA fees.</p>
     </section>
 
     <section id="rules" aria-labelledby="rules-title">

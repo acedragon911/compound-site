@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 570" fill="white">
+  <defs>
+    <linearGradient id="cotton" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".52"/>
+    </linearGradient>
+    <path id="cloud" fill="url(#cotton)" d="M0 63q1-12 19-13 9-25 39-20c11-40 72-41 88 5q28-12 43 13 26-1 30 15Z"/>
+  </defs>
+  <circle cx="1222" cy="237" r="115" opacity=".16"/>
+  <circle cx="1222" cy="237" r="92" opacity=".26"/>
+  <circle cx="1222" cy="237" r="75" fill="#fff2ad"/>
+  <use href="#cloud" transform="translate(-136 105) scale(1.32)"/>
+  <use href="#cloud" transform="translate(1204 202) scale(1.38)"/>
+  <use href="#cloud" transform="translate(1355 350) scale(.6)" opacity=".75"/>
+  <use href="#cloud" transform="translate(-158 424) scale(1.17)" opacity=".95"/>
+</svg>
