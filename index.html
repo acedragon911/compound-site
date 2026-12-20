@@ -20,8 +20,8 @@
   <meta name="twitter:image" content="https://acedragon911.github.io/compound-site/share.png">
   <meta name="twitter:image:alt" content="Compound’s island city and skiing snowman against a sunny harbor.">
   <link rel="icon" href="art/skier.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="tour.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="tour.js?v=2" defer></script>
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -43,7 +43,9 @@
         <div class="pitch">
           <h1 id="hero-title">Sleep. Walk.<br><span>Get rich.</span></h1>
           <p>Turn your sleep and steps into dice rolls. Build a city that earns rent while you’re&nbsp;away.</p>
-          <a class="jump" href="#play">Explore the game <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <div class="actions"><a class="jump" href="#play">How to play <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l9 4v6q0 6-9 10-9-4-9-10V6Z M8 12l3 3 5-6"/></svg>No paid rolls</span>
+          </div>
         </div>
         <div class="stage">
           <div class="phone">
@@ -63,23 +65,34 @@
         <li>
           <div class="art"><img src="art/moon.svg" alt=""></div>
           <h3>Earn your rolls</h3>
-          <p>Wake up to 3 Roll Tokens after 8 hours of sleep. Every 2,000 steps earns another, up to 5 a day.</p>
+          <p>Sleep 8 hours for 3 Roll Tokens. Every 2,000 steps earns another, up to 5 a day from walking.</p>
         </li>
         <li>
           <div class="art dice"><img src="art/die.svg" alt=""><img src="art/die.svg" alt=""></div>
           <h3>Roll two dice</h3>
-          <p>Spend a token for a chance at a property deed or company shares. Duplicates earn upgrade shards.</p>
+          <p>Spend a token to roll for a deed or company shares. Duplicates earn upgrade shards.</p>
         </li>
         <li>
           <div class="art"><img src="art/deed.svg" alt=""></div>
           <h3>Collect the rent</h3>
-          <p>Your city keeps earning for up to 8 hours offline. Come back to collect rent and dividends, then roll again.</p>
+          <p>Deeds earn rent. Shares pay dividends. By default, your city earns for up to 8 hours offline.</p>
         </li>
       </ol>
-      <p class="note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l9 4v6q0 6-9 10-9-4-9-10V6Z M8 12l3 3 5-6"/></svg>Roll Tokens are never for sale. Your health data stays on your iPhone.</p>
+      <div id="table" role="group" aria-labelledby="table-title" hidden>
+        <div class="throw">
+          <div class="pair" aria-hidden="true"><span></span><span></span></div>
+          <button type="button" class="jump" id="roll"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6"/></svg>Roll the dice</button>
+        </div>
+        <div class="odds">
+          <h3 id="table-title">What will you roll?</h3>
+          <p>Roll or pick a total. You start this demo with one deed and no prestige bonuses.</p>
+          <div class="totals" role="group" aria-label="Dice totals and chances"></div>
+          <p role="status" aria-atomic="true" id="result"><strong></strong><span></span></p>
+        </div>
+      </div>
     </section>
 
-    <section id="tour" aria-labelledby="tour-title">
+    <section id="tour" data-weather="snow" aria-labelledby="tour-title">
       <div class="wrap gallery">
         <div class="tour-heading">
           <p class="label">City tour</p>
@@ -91,17 +104,25 @@
           </div>
         </div>
         <div class="switches" aria-label="Game screenshots" role="group">
-          <button type="button" aria-pressed="true" aria-controls="screen" data-image="snow" data-alt="Snow falling over the white rooftops and streets of Lantern Coast.">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17a4 4 0 0 1-1-8 7 7 0 0 1 13.5 1A3.5 3.5 0 0 1 18 17ZM8 21h.01M12 21h.01M16 21h.01"/></svg>
-            <span>Real local weather<small>Snow outside? It settles on your rooftops, too. Weather changes the view and leaves your odds alone.</small></span>
-          </button>
+          <div class="weather">
+            <button type="button" aria-pressed="true" aria-controls="screen" data-image="weather">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 15a4 4 0 0 1-1-8 7 7 0 0 1 13.5 1A3.5 3.5 0 0 1 18 15ZM8 19h.01M12 19h.01M16 19h.01"/></svg>
+              <span>Real local weather<small>Snow outside? It settles on your roofs, too. Change the sky here to see it in action.</small></span>
+            </button>
+            <div class="forecast" role="group" aria-label="Preview the weather">
+              <button type="button" aria-controls="screen" aria-pressed="false" data-image="wx-clear" data-alt="Sunshine over the green lawns of Lantern Coast."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0Z"/></svg>Sun</button>
+              <button type="button" aria-controls="screen" aria-pressed="false" data-image="wx-heavy-rain" data-alt="Rain splashing down on the streets of Lantern Coast."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 15a4 4 0 0 1-1-8 7 7 0 0 1 13.5 1A3.5 3.5 0 0 1 18 15ZM8 18l-1 3m6-3-1 3m6-3-1 3"/></svg>Rain</button>
+              <button type="button" aria-controls="screen" aria-pressed="true" data-image="snow" data-alt="Snow settling on the rooftops of Lantern Coast."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v20M3 7l18 10M3 17 21 7M9 4l3 3 3-3M9 20l3-3 3 3M4 11l3-2-1-4M20 13l-3 2 1 4M4 13l3 2-1 4M20 11l-3-2 1-4"/></svg>Snow</button>
+              <button type="button" aria-controls="screen" aria-pressed="false" data-image="wx-night-storm" data-alt="A nighttime storm over Lantern Coast."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 15a4 4 0 0 1-1-8 7 7 0 0 1 13.5 1A3.5 3.5 0 0 1 18 15ZM13 12l-4 6h5l-2 4"/></svg>Storm</button>
+            </div>
+          </div>
           <button type="button" aria-pressed="false" aria-controls="screen" data-image="recap" data-alt="Good morning recap showing sleep, steps, streak, six tokens and income earned while away.">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18M6 21h12M7 14a5 5 0 0 1 10 0M12 2v3M4 6l2 2M20 6l-2 2M2 13h1M21 13h1"/></svg>
-            <span>Morning recap<small>See what you earned overnight. Compound reads sleep and steps from Apple Health to count your rolls.</small></span>
+            <span>Morning recap<small>Sleep 6, 7 or 8+ hours for 1, 2 or 3 tokens. Get 1 extra from night 5 of a streak. Each night, start within an hour of bedtime and sleep at least 4 hours.</small></span>
           </button>
-          <button type="button" aria-pressed="false" aria-controls="screen" data-image="roll" data-alt="A roll of three and five upgrades Neon Pagoda to a tier D condo.">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11l10-9 10 9M5 9v12h14V9M10 21v-8h4v8"/></svg>
-            <span>Deeds and tiers<small>Duplicates turn into shards. Three shards raise a tier, taking your first duplex one step closer to a landmark.</small></span>
+          <button type="button" aria-pressed="false" aria-controls="screen" data-image="shares" data-alt="Share portfolio with seats at SpaceY and Anthropomorphic earning dividends.">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20h18M6 16v-3m6 3V9m6 7V4"/></svg>
+            <span>Company seats<small>Take a seat at Pear or SpaceY. Market swings change your dividends, but your rank uses the shares’ book value.</small></span>
           </button>
           <button type="button" aria-pressed="false" aria-controls="screen" data-image="ladder" data-alt="The rank ladder at Tycoon, with Magnate, Mogul and Dynasty still ahead.">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6l5 5 5-8 5 8 5-5-3 11H5ZM6 21h12"/></svg>
@@ -114,74 +135,39 @@
     <section id="tiers" class="wrap" aria-labelledby="tiers-title">
       <p class="label">Property tiers</p>
       <h2 id="tiers-title">From duplex to landmark</h2>
-      <p class="tier-intro">Every deed starts at F. Each duplicate gives you a shard. Every three shards move your deed up one tier until you reach SSS.</p>
+      <p class="tier-intro">Every deed starts at F. A duplicate gives you a shard. Three shards lift you one tier closer to an SSS landmark.</p>
       <div class="buildings">
-        <div class="building">
-          <img src="art/deed.svg" width="170" height="126" alt="">
-          <table>
-            <caption>Duplex</caption>
-            <thead>
-              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row"><span>F</span></th><td>1×</td><td>99%</td></tr>
-              <tr><th scope="row"><span>E</span></th><td>1.55×</td><td>86%</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="building">
-          <img src="art/condo.svg" width="170" height="200" alt="">
-          <table>
-            <caption>Condo</caption>
-            <thead>
-              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row"><span>D</span></th><td>2.4×</td><td>56%</td></tr>
-              <tr><th scope="row"><span>C</span></th><td>3.7×</td><td>54%</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="building">
-          <img src="art/hotel.svg" width="170" height="200" alt="">
-          <table>
-            <caption>Hotel</caption>
-            <thead>
-              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row"><span>B</span></th><td>5.8×</td><td>39%</td></tr>
-              <tr><th scope="row"><span>A</span></th><td>9×</td><td>36%</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="building">
-          <img src="art/skyscraper.svg" width="170" height="200" alt="">
-          <table>
-            <caption>Skyscraper</caption>
-            <thead>
-              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row"><span>S</span></th><td>14×</td><td>31%</td></tr>
-              <tr><th scope="row"><span>SS</span></th><td>22×</td><td>29%</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="building">
-          <img src="art/landmark.svg" width="170" height="200" alt="">
-          <table>
-            <caption>Landmark</caption>
-            <thead>
-              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row"><span>SSS</span></th><td>34×</td><td>25%</td></tr>
-            </tbody>
-          </table>
+        <figure><img src="art/deed.svg" width="170" height="126" alt=""><figcaption>Duplex</figcaption></figure>
+        <figure><img src="art/condo.svg" width="170" height="200" alt=""><figcaption>Condo</figcaption></figure>
+        <figure><img src="art/hotel.svg" width="170" height="200" alt=""><figcaption>Hotel</figcaption></figure>
+        <figure><img src="art/skyscraper.svg" width="170" height="200" alt=""><figcaption>Skyscraper</figcaption></figure>
+        <figure><img src="art/landmark.svg" width="170" height="200" alt=""><figcaption>Landmark</figcaption></figure>
+      </div>
+      <h3>Rent by tier</h3>
+      <dl class="ladder">
+        <div><dt>F</dt><dd>1×</dd></div>
+        <div><dt>E</dt><dd>1.55×</dd></div>
+        <div><dt>D</dt><dd>2.4×</dd></div>
+        <div><dt>C</dt><dd>3.7×</dd></div>
+        <div><dt>B</dt><dd>5.8×</dd></div>
+        <div><dt>A</dt><dd>9×</dd></div>
+        <div><dt>S</dt><dd>14×</dd></div>
+        <div><dt>SS</dt><dd>22×</dd></div>
+        <div><dt>SSS</dt><dd>34×</dd></div>
+      </dl>
+      <p class="tier-note">Each tier multiplies the lot’s base rent and book value. Even a landmark has bills. At SSS, taxes, maintenance and the mortgage take 25% of rent before bonuses.</p>
+    </section>
+
+    <section id="rules" aria-labelledby="rules-title">
+      <div class="wrap">
+        <h2 id="rules-title">House rules</h2>
+        <div class="pledges">
+          <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12q3 0 3 3v12q0 3-3 3H6q-3 0-3-3V6q0-3 3-3ZM8 8h.1m4 4h.1m4 4h.1"/></svg><h3>No paid rolls</h3><p>You can’t buy Roll Tokens or extra rolls.</p></div>
+          <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12ZM17 3v6m-3-3h6"/></svg><h3>Rough night?</h3><p>A short night never costs you tokens, cash or deeds.</p></div>
+          <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 5 7-1 12 6c5-7 14-1 9 6ZM6 12h3l2-3 2 6 2-3h3"/></svg><h3>Health stays local</h3><p>Compound reads sleep and steps from Apple Health on your iPhone.</p></div>
+          <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 15a4 4 0 0 1-1-8 7 7 0 0 1 13.5 1A3.5 3.5 0 0 1 18 15ZM8 19h.01M12 19h.01M16 19h.01"/></svg><h3>Optional weather</h3><p>Use your approximate location for weather, with no background tracking.</p></div>
         </div>
       </div>
-      <p class="tier-note">Each tier multiplies the lot’s base rent and book value. Bills are a percentage of rent before bonuses. They cover taxes, maintenance and the mortgage, plus extra maintenance and HOA fees for condos.</p>
     </section>
 
     <section class="closing" aria-labelledby="closing-title">
@@ -192,6 +178,7 @@
   </main>
   <footer class="wrap">
     <span>© 2026 Compound</span>
+    <p>Game screens are from a build in development. Company names are parodies.<br>In-game weather data by Open-Meteo (CC BY 4.0).</p>
     <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
   </footer>
 </body>
