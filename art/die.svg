@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 118">
+  <defs>
+    <linearGradient id="face" x2="0.3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ecfcff"/></linearGradient>
+    <linearGradient id="side" x2="0" y2="1"><stop stop-color="#bcf0ff"/><stop offset="1" stop-color="#8fcde3"/></linearGradient>
+  </defs>
+  <path fill="#b1e0ef" d="M6 27Q6 18 14 15L44 3Q51 0 60 3l41 14q7 3 7 12v52q0 9-7 13l-29 18q-7 4-15 1L14 95Q6 92 6 83Z"/>
+  <path fill="white" d="M8 21q0-4 9-7L44 3Q51 0 60 3l41 14q7 4 0 7L70 39q-7 3-15 0Z"/>
+  <path fill="url(#side)" d="M67 46q0-7 7-10l29-15q5-2 5 8v52q0 9-7 13l-29 18q-5 1-5-7Z"/>
+  <path fill="url(#face)" stroke="#fff" stroke-width="2" d="M7 26q0-9 9-6l40 15q8 3 8 12v56q0 10-9 6L15 92Q7 89 7 80Z"/>
+  <g fill="#144560">
+    <g transform="matrix(.94 .38 0 1 8 19)">
+      <circle cx="15" cy="16" r="6.6"/><circle cx="44" cy="16" r="6.6"/>
+      <circle cx="29.5" cy="35" r="6.6"/><circle cx="15" cy="54" r="6.6"/><circle cx="44" cy="54" r="6.6"/>
+    </g>
+    <g transform="matrix(.76 -.43 0 1 67 40)"><circle cx="14" cy="17" r="7"/><circle cx="39" cy="52" r="7"/></g>
+    <ellipse cx="57" cy="20" rx="9" ry="4.3"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 465" fill="#fff9bc">
+  <defs>
+    <path id="star" d="M0-15Q2-2 11 0 2 2 0 15-2 2-11 0-2-2 0-15Z"/>
+    <pattern id="sky" width="313" height="197" patternUnits="userSpaceOnUse">
+      <circle cx="150" cy="26" r="2"/><circle cx="296" cy="123" r="2"/><circle cx="50" cy="81" r="2"/>
+      <circle cx="75" cy="35" r="1.5"/><circle cx="141" cy="116" r="1.5"/><circle cx="234" cy="81" r="2"/>
+      <circle cx="86" cy="169" r="3"/><circle cx="181" cy="161" r="2"/>
+      <use href="#star" transform="translate(260 46) scale(.5)"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" fill-rule="evenodd" d="M0 0h1440v460H0zM474 16H966V300H474Z" opacity=".7"/>
+  <use href="#star" x="264" y="139"/><use href="#star" x="547" y="100"/>
+  <use href="#star" x="946" y="175"/><use href="#star" x="1282" y="149"/>
+  <use href="#star" x="400" y="248"/><use href="#star" x="1004" y="286"/>
+  <circle cx="1040" cy="93" r="66" opacity=".07"/>
+  <circle cx="1040" cy="93" r="54" opacity=".08"/>
+  <path d="M1046 49a45 45 0 1040 64 47 47 0 01-40-64Z"/>
+</svg>

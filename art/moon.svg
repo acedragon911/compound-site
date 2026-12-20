@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 126">
+  <defs><linearGradient id="moon" x2=".3" y2="1"><stop stop-color="#ffe378"/><stop offset="1" stop-color="#ffb023"/></linearGradient></defs>
+  <path d="M94 13A49 49 0 1 0 129 87Q69 86 94 13Z" fill="#f18c1d"/>
+  <path d="M94 12A47 47 0 1 0 129 84 51 51 0 0 1 94 12" fill="url(#moon)"/>
+  <path d="M51 56q2-20 21-29" fill="none" stroke="#fff6b4" stroke-width="6" stroke-linecap="round"/>
+  <path fill="#a1d5ef" d="M14 94q1-14 16-15 10-29 37-12 9-3 16 7 17 1 19 20Z"/>
+  <path fill="#d5f4ff" d="M14 89q1-14 16-15 10-29 37-12 9-3 16 7 17 1 19 20Z"/>
+  <path fill="#61bddc" d="M106 25h18v5l-11 12h11v5h-19v-5l11-12h-10zm24-15h14v4l-8 10h8v4h-14v-4l8-10h-8z"/>
+  <path fill="#ffbf27" d="M136 42q1 14 12 15-11 1-12 15-1-14-12-15 11-1 12-15M29 12q1 10 10 12-9 2-10 12-2-10-10-12 9-2 10-12"/>
+</svg>

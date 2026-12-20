@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="gold" x2="0.45" y2="1">
+      <stop stop-color="#ffec8c"/><stop offset=".5" stop-color="#ffcf3d"/><stop offset=".52" stop-color="#ffc12c"/><stop offset="1" stop-color="#ffb622"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#ffae26"/><stop offset=".5" stop-color="#ffbe2a"/><stop offset=".53" stop-color="#f6960f"/><stop offset="1" stop-color="#e68212"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="61" cy="55" rx="44" ry="51" fill="url(#edge)"/>
+  <path d="M92 24h4M92 39h10M94 57h10M93 73h8M88 88h6" fill="none" stroke="#eb8313" stroke-width="3"/>
+  <ellipse cx="48" cy="53" rx="44" ry="50" fill="url(#gold)" stroke="#fff8ba" stroke-width="3"/>
+  <ellipse cx="48" cy="54" rx="35" ry="40" fill="#ffb120" stroke="#ffe66a" stroke-width="3"/>
+  <ellipse cx="48" cy="52" rx="35" ry="40" fill="none" stroke="#f89312" stroke-width="3"/>
+  <path id="star" fill="#e9800d" d="M45 30q3-6 6 0l6 14 13 3q5 1 1 6L61 64l1 14q0 5-4 2l-10-7-11 7q-5 3-4-3l2-14-10-10q-5-5 1-6l13-3Z"/>
+  <path fill="#fff6a2" d="M45 26q3-6 6 0l6 14 13 3q5 1 1 6L61 60l1 14q0 5-4 2l-10-7-11 7q-5 3-4-3l2-14-10-10q-5-5 1-6l13-3Z"/>
+</svg>

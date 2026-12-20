@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 440">
+  <defs>
+    <linearGradient id="bay" x2="0" y2="1"><stop stop-color="#91e3e0"/><stop offset=".54" stop-color="#4eced3"/><stop offset="1" stop-color="#27b2c6"/></linearGradient>
+    <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#a0deda"/><stop offset="1" stop-color="#cbefe0"/></linearGradient>
+    <pattern id="glass" width="11" height="11" patternUnits="userSpaceOnUse"><rect width="6" height="6" rx="1" fill="#ebfff8" opacity=".65"/></pattern>
+    <pattern id="ripple" width="386" height="89" patternUnits="userSpaceOnUse">
+      <path d="M0 22h33m17 0h9m-1 8h23m65 14h45m10 0h15m56-29h46m-51 58h22m-184-9h38m203-20h31" fill="none" stroke="#e8fffb" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+      <path d="M33 48h49m-20 7h35m183-32h55m-151 47h34m-122-65h30" fill="none" stroke="#219fae" stroke-width="5" stroke-linecap="round" opacity=".25"/>
+    </pattern>
+    <g id="tower">
+      <path d="M0 0h35v134H0Z" fill="#a1d6d7"/><path d="M35 0h18v134H35Z" fill="#80c5ce"/>
+      <path d="M0 0h53v6H0Z" fill="#e9fff5"/><path d="M3 9h32v120H3Z" fill="url(#glass)"/>
+      <path d="M7-9h27v9H7zM17-28h3V0h-3z" fill="#92cbd3"/>
+    </g>
+    <g id="hotel">
+      <path d="M0 0h69v98H0Z" fill="#74c3c6"/><path d="M48 0h21v98H48Z" fill="#60b1c3"/>
+      <path d="M-2 0h73M-2 16h73M-2 32h73M-2 48h73M-2 64h73M-2 80h73" fill="none" stroke="#def5e4" stroke-width="6"/>
+    </g>
+    <g id="boat">
+      <ellipse cx="39" cy="82" rx="39" ry="5" fill="#168fa8" opacity=".6"/>
+      <path d="M2 61h76L65 74H16Z" fill="#236589"/><path d="M11 69h59l-5 5H16Z" fill="#fff"/>
+      <path d="M38 0h3v63h-3z" fill="#40738b"/>
+      <path d="M35 5L3 56h32z" fill="#fffef5"/><path d="M44 11l31 45H44Z" fill="#ff7553"/>
+      <path d="M44 30l8-7 9 13-17 11Z" fill="#ffaf65"/>
+      <path d="M-9 77H85" stroke="white" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="pine">
+      <path d="M-4 0h8v-46h-8z" fill="#955c43"/>
+      <path d="M0-106l23 49H13l18 35Q0-12-31-22l18-35h-10Z" fill="#1f907b"/>
+      <path d="M0-106v88l-31-4 18-35h-10Z" fill="#54c38b"/>
+      <path d="M-23-57l23-49 14 30-15-13-12 32Z" fill="#85d789"/>
+    </g>
+    <g id="tree">
+      <path d="M-4 0h8v-59h-8z" fill="#986140"/>
+      <ellipse cy="-66" rx="38" ry="43" fill="#239c79"/>
+      <ellipse cx="-10" cy="-74" rx="32" ry="36" fill="#59c87a"/>
+      <ellipse cx="-16" cy="-86" rx="24" ry="21" fill="#94df79"/>
+      <ellipse cx="-24" cy="-93" rx="10" ry="5" fill="#c4ee88" transform="rotate(-26 -24 -93)"/>
+    </g>
+    <g id="house">
+      <path fill="#fffcde" d="M0 0h76v-46H0Z"/><path fill="#e2ccb2" d="M76-46L98-72l22 26V0H76Z"/>
+      <path fill="#f27149" d="M-8-45l24-29h84L77-45Z"/><path fill="#ff9f58" d="M15-74h85l-4 6H10Z"/>
+      <path fill="#327094" d="M9-32h12v17H9zm22 0h12v17H31zm22 0h12v17H53zm39-17h12v12H92zm-2 25h16V0H90z"/>
+      <path d="M-6-44h81l23-29 26 30" stroke="#fff9e8" stroke-width="6" fill="none" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- The opposite shore -->
+  <path fill="#c4e8e0" d="M0 52q85-43 222 72c105 80 177 5 263 40 166 69 226-148 416-44 140 74 147-58 244-22 174 75 193-144 334-71v183H0Z"/>
+  <path fill="url(#hill)" d="M0 148q70-102 245 13t307 3q106-71 237-14c165 75 226-151 386-26q99 71 265-58v147H0Z"/>
+  <g opacity=".89">
+    <use href="#tower" x="9" y="62"/><use href="#hotel" x="48" y="115"/>
+    <use href="#tower" transform="translate(135 135) scale(.55)"/>
+    <use href="#tower" transform="translate(195 144) scale(.45)"/>
+    <use href="#hotel" transform="translate(280 162) scale(.46)"/>
+    <use href="#tower" transform="translate(566 149) scale(.5)"/>
+    <use href="#hotel" transform="translate(593 160) scale(.51)"/>
+    <use href="#tower" transform="translate(639 123) scale(.66)"/>
+    <use href="#tower" transform="translate(676 100) scale(.85)"/>
+    <use href="#hotel" transform="translate(705 131) scale(.83)"/>
+    <use href="#tower" transform="translate(777 146) scale(.52)"/>
+    <use href="#tower" transform="translate(1180 144) scale(.5)"/>
+    <use href="#hotel" transform="translate(1210 155) scale(.58)"/>
+    <use href="#tower" transform="translate(1305 123) scale(.84)"/>
+    <use href="#tower" transform="translate(1390 66) scale(1.1)"/>
+  </g>
+  <path fill="#65bfaf" d="M0 176q70-38 145 10 107-25 192 10 77-17 160-3 95-30 168-12 58-22 130-1 120-52 209 10 143-25 213-7 113-36 223-18v51H0Z"/>
+  <path fill="#6bc8b0" d="M0 210v-40q33-30 80 16t133 14q89-22 160 8Z"/>
+  <path fill="url(#bay)" d="M0 202h1440v238H0z"/>
+  <path fill="url(#ripple)" d="M0 202h1440v238H0z"/>
+  <path d="M0 203h1440M261 209h307m94 0h144m360 0h219" stroke="#edfff4" stroke-width="3" opacity=".75"/>
+  <use href="#boat" transform="translate(511 217) scale(.55)"/>
+  <use href="#boat" transform="translate(232 233) scale(1.05)"/>
+  <use href="#boat" transform="translate(1225 312) scale(.74)"/>
+  <!-- Lighthouse point -->
+  <g transform="translate(1348 268)">
+    <ellipse cy="9" rx="138" ry="17" fill="#199ea6" opacity=".53"/>
+    <path d="M-127 1l32-30 32-7 25-21 132 3V5l-90 6Z" fill="#5689a2"/>
+    <path d="M-127 1l32-30 24 7 19-21 34 13 17 37-63-3Z" fill="#85afaf"/>
+    <path d="M-102-30q26-33 65-22 71-29 155-14v35Q13-20-102-30Z" fill="#9ce080"/>
+    <use href="#pine" transform="translate(48 -51) scale(.9)"/><use href="#pine" transform="translate(81 -54) scale(1.15)"/>
+    <g transform="translate(-20 -46)">
+      <path d="M-26 0l12-117h28L26 0Z" fill="#fffcdf"/>
+      <path d="M-22-35l3-31h38l3 31zm6-66 2-16h28l2 16Z" fill="#ff7155"/>
+      <path d="M5-110h9L26 0H9Z" fill="#1b5371" opacity=".17"/>
+      <path d="M-23-117h46v7h-46zM-15-143h30v26h-30z" fill="#285e78"/>
+      <path d="M-10-137h8v15h-8zm13 0h7v15H3z" fill="#ffdb69"/>
+      <path d="M-23-143L0-160l23 17Z" fill="#f45c45"/>
+      <path d="M0-154v-29" stroke="#39677b" stroke-width="3"/>
+      <path d="M0-183l26 6-26 7z" fill="#ff6753"/>
+      <rect x="-5" y="-88" width="10" height="15" rx="4" fill="#306581"/>
+      <path d="M-6 0v-15a6 6 0 0112 0V0Z" fill="#32607a"/>
+    </g>
+    <use href="#house" transform="translate(17 -40) scale(.63)"/>
+    <use href="#tree" transform="translate(76 -24) scale(.58)"/>
+    <use href="#pine" transform="translate(-70 -33) scale(.48)"/>
+    <path d="M-135 3h48m13 3h36m-15 14H67" fill="none" stroke="#e5fffc" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Near shore -->
+  <path d="M0 329q88-16 142 36l52 31 70 44H0Z" fill="#218e87"/>
+  <path d="M0 316q101 7 159 52l35 28-135-10-59-12Z" fill="#9edf79"/>
+  <use href="#pine" transform="translate(93 330) scale(.93)"/>
+  <use href="#pine" transform="translate(127 335) scale(.69)"/>
+  <use href="#house" transform="translate(-40 355) scale(1.2)"/>
+  <use href="#tree" transform="translate(18 377) scale(1.32)"/>
+  <use href="#tree" transform="translate(71 399) scale(.83)"/>
+  <use href="#pine" transform="translate(147 399) scale(.69)"/>
+  <path d="M0 364q22-13 49 3 33-26 67 13 57-20 89 34l33 26H0Z" fill="#37b684"/>
+  <path d="M0 385q31-23 69 13 55-21 110 42H0Z" fill="#218f78"/>
+</svg>

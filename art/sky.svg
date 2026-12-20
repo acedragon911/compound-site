@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 570" fill="white">
+  <defs>
+    <linearGradient id="cotton" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".52"/>
+    </linearGradient>
+    <path id="cloud" fill="url(#cotton)" d="M0 63q1-12 19-13 9-25 39-20c11-40 72-41 88 5q28-12 43 13 26-1 30 15Z"/>
+    <path id="gull" fill="none" stroke="#4e9dae" stroke-width="3.5" stroke-linecap="round" d="M0 2q10-2 16 7Q20 0 31 0"/>
+  </defs>
+  <circle cx="1222" cy="237" r="115" opacity=".16"/>
+  <circle cx="1222" cy="237" r="92" opacity=".26"/>
+  <circle cx="1222" cy="237" r="75" fill="#fff2ad"/>
+  <use href="#cloud" transform="translate(-136 105) scale(1.32)"/>
+  <use href="#cloud" transform="translate(630 117) scale(.7)" opacity=".78"/>
+  <use href="#cloud" transform="translate(1204 202) scale(1.38)"/>
+  <use href="#cloud" transform="translate(1355 350) scale(.6)" opacity=".75"/>
+  <use href="#cloud" transform="translate(-158 424) scale(1.17)" opacity=".95"/>
+  <g opacity=".85">
+    <rect x="54" y="200" width="87" height="6" rx="3"/>
+    <rect x="151" y="200" width="22" height="6" rx="3"/>
+    <rect x="1275" y="307" width="109" height="7" rx="4"/>
+    <rect x="1180" y="316" width="58" height="4" rx="2"/>
+    <rect x="607" y="166" width="73" height="4" rx="2"/>
+    <rect x="681" y="476" width="80" height="5" rx="3"/>
+    <rect x="661" y="476" width="12" height="5" rx="3"/>
+  </g>
+  <use href="#gull" transform="translate(729 221) rotate(-13) scale(.86)"/>
+  <use href="#gull" transform="translate(765 192) rotate(4) scale(.6)"/>
+  <use href="#gull" transform="translate(1310 395) rotate(6)"/>
+  <use href="#gull" transform="translate(1280 424) rotate(-8) scale(.58)"/>
+</svg>

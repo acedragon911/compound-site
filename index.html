@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#b4eaff">
+  <title>Compound — Sleep. Walk. Get rich.</title>
+  <meta name="description" content="Turn real sleep and steps into dice rolls. Win deeds, collect rent and build a city that earns while you’re away. Compound is an idle tycoon coming soon to iPhone.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://acedragon911.github.io/compound-site/">
+  <meta property="og:title" content="Compound — Sleep. Walk. Get rich.">
+  <meta property="og:description" content="Your sleep and steps power a tiny city. An idle tycoon coming soon to iPhone.">
+  <meta property="og:image" content="https://acedragon911.github.io/compound-site/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Compound’s island city and skiing snowman against a sunny harbor. Sleep. Walk. Get rich.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Compound — Sleep. Walk. Get rich.">
+  <meta name="twitter:description" content="Your sleep and steps power a tiny city. An idle tycoon coming soon to iPhone.">
+  <meta name="twitter:image" content="https://acedragon911.github.io/compound-site/share.png">
+  <meta name="twitter:image:alt" content="Compound’s island city and skiing snowman against a sunny harbor.">
+  <link rel="icon" href="art/skier.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="tour.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v18M4 13l8 8 8-8"/></symbol>
+    <symbol id="mobile" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
+  </svg>
+  <main>
+    <section class="hero" id="top" aria-labelledby="brand">
+      <header class="wrap">
+        <a class="brand" id="brand" href="#top"><img width="52" height="52" src="art/skier.svg" alt="">Compound</a>
+        <nav aria-label="Page">
+          <a href="#play">How to play</a>
+          <a href="#tour">City tour</a>
+        </nav>
+        <span class="status"><svg aria-hidden="true"><use href="#mobile"/></svg>Coming soon to iPhone</span>
+      </header>
+      <div class="intro wrap">
+        <div class="pitch">
+          <h1>Sleep. Walk.<br><span>Get rich.</span></h1>
+          <p>Turn your sleep and steps into dice rolls. Build a city that earns rent while you’re&nbsp;away.</p>
+          <a class="jump" href="#play">Explore the game <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="stage">
+          <div class="phone">
+            <img src="screens/city.webp" alt="Compound’s Lantern Coast city with a skier, seven colorful buildings, $23,783 to collect and a Roll button." width="552" height="1200" fetchpriority="high">
+          </div>
+          <img class="die" src="art/die.svg" alt="">
+          <img class="coin" src="art/coin.svg" alt="">
+        </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16 Q170 62 383 26T782 28T1143 24T1440 25V61H0Z"/></svg>
+    </section>
+
+    <section id="play" class="wrap" aria-labelledby="play-title">
+      <p class="label">How to play</p>
+      <h2 id="play-title">A day in Compound</h2>
+      <ol class="steps">
+        <li>
+          <div class="art"><img src="art/moon.svg" alt=""></div>
+          <h3>Earn your rolls</h3>
+          <p>Wake up to 3 Roll Tokens after 8 hours of sleep. Every 2,000 steps earns another, up to 5 a day.</p>
+        </li>
+        <li>
+          <div class="art dice"><img src="art/die.svg" alt=""><img src="art/die.svg" alt=""></div>
+          <h3>Roll two dice</h3>
+          <p>Spend a token for a chance at a property deed or company shares. Duplicates earn upgrade shards.</p>
+        </li>
+        <li>
+          <div class="art"><img src="art/deed.svg" alt=""></div>
+          <h3>Collect the rent</h3>
+          <p>Your city keeps earning for up to 8 hours offline. Come back to collect rent and dividends, then roll again.</p>
+        </li>
+      </ol>
+      <p class="note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l9 4v6q0 6-9 10-9-4-9-10V6Z M8 12l3 3 5-6"/></svg>Roll Tokens are never for sale. Your health data stays on your iPhone.</p>
+    </section>
+
+    <section id="tour" aria-labelledby="tour-title">
+      <div class="wrap gallery">
+        <div class="tour-heading">
+          <p class="label">City tour</p>
+          <h2 id="tour-title">Inside the game</h2>
+        </div>
+        <div class="preview">
+          <div class="phone" id="screen">
+            <img src="screens/snow.webp" width="552" height="1200" alt="Snow falling over the white rooftops and streets of Lantern Coast.">
+          </div>
+        </div>
+        <div class="switches" aria-label="Game screenshots" role="group">
+          <button type="button" aria-pressed="true" aria-controls="screen" data-image="snow" data-alt="Snow falling over the white rooftops and streets of Lantern Coast.">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17a4 4 0 0 1-1-8 7 7 0 0 1 13.5 1A3.5 3.5 0 0 1 18 17ZM8 21h.01M12 21h.01M16 21h.01"/></svg>
+            <span>Real local weather<small>Snow outside? It settles on your rooftops, too. Weather changes the view and leaves your odds alone.</small></span>
+          </button>
+          <button type="button" aria-pressed="false" aria-controls="screen" data-image="recap" data-alt="Good morning recap showing sleep, steps, streak, six tokens and income earned while away.">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18M6 21h12M7 14a5 5 0 0 1 10 0M12 2v3M4 6l2 2M20 6l-2 2M2 13h1M21 13h1"/></svg>
+            <span>Morning recap<small>See what you earned overnight. Compound reads sleep and steps from Apple Health to count your rolls.</small></span>
+          </button>
+          <button type="button" aria-pressed="false" aria-controls="screen" data-image="roll" data-alt="A roll of three and five upgrades Neon Pagoda to a tier D condo.">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11l10-9 10 9M5 9v12h14V9M10 21v-8h4v8"/></svg>
+            <span>Deeds and tiers<small>Duplicates turn into shards. Three shards raise a tier, taking your first duplex one step closer to a landmark.</small></span>
+          </button>
+          <button type="button" aria-pressed="false" aria-controls="screen" data-image="ladder" data-alt="The rank ladder at Tycoon, with Magnate, Mogul and Dynasty still ahead.">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6l5 5 5-8 5 8 5-5-3 11H5ZM6 21h12"/></svg>
+            <span>Rank ladder<small>Climb from Broke to Dynasty as your net worth grows. Reach Tycoon to start over with a permanent rent bonus.</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="closing" aria-labelledby="closing-title">
+      <img src="art/skier.svg" width="102" height="102" alt="">
+      <h2 id="closing-title">Compound</h2>
+      <p><svg aria-hidden="true"><use href="#mobile"/></svg>Coming soon to iPhone</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Compound</span>
+    <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>
