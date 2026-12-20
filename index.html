@@ -29,18 +29,19 @@
     <symbol id="mobile" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
   </svg>
   <main>
-    <section class="hero" id="top" aria-labelledby="brand">
+    <section class="hero" id="top" aria-labelledby="hero-title">
       <header class="wrap">
         <a class="brand" id="brand" href="#top"><img width="52" height="52" src="art/skier.svg" alt="">Compound</a>
         <nav aria-label="Page">
           <a href="#play">How to play</a>
           <a href="#tour">City tour</a>
+          <a href="#tiers">Property tiers</a>
         </nav>
         <span class="status"><svg aria-hidden="true"><use href="#mobile"/></svg>Coming soon to iPhone</span>
       </header>
       <div class="intro wrap">
         <div class="pitch">
-          <h1>Sleep. Walk.<br><span>Get rich.</span></h1>
+          <h1 id="hero-title">Sleep. Walk.<br><span>Get rich.</span></h1>
           <p>Turn your sleep and steps into dice rolls. Build a city that earns rent while you’re&nbsp;away.</p>
           <a class="jump" href="#play">Explore the game <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
@@ -109,6 +110,80 @@
         </div>
       </div>
     </section>
+
+    <section id="tiers" class="wrap" aria-labelledby="tiers-title">
+      <p class="label">Property tiers</p>
+      <h2 id="tiers-title">From duplex to landmark</h2>
+      <p class="tier-intro">Every deed starts at F. Each duplicate gives you a shard. Every three shards move your deed up one tier until you reach SSS.</p>
+      <div class="buildings">
+        <div class="building">
+          <img src="art/deed.svg" width="170" height="126" alt="">
+          <table>
+            <caption>Duplex</caption>
+            <thead>
+              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><span>F</span></th><td>1×</td><td>99%</td></tr>
+              <tr><th scope="row"><span>E</span></th><td>1.55×</td><td>86%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="building">
+          <img src="art/condo.svg" width="170" height="200" alt="">
+          <table>
+            <caption>Condo</caption>
+            <thead>
+              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><span>D</span></th><td>2.4×</td><td>56%</td></tr>
+              <tr><th scope="row"><span>C</span></th><td>3.7×</td><td>54%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="building">
+          <img src="art/hotel.svg" width="170" height="200" alt="">
+          <table>
+            <caption>Hotel</caption>
+            <thead>
+              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><span>B</span></th><td>5.8×</td><td>39%</td></tr>
+              <tr><th scope="row"><span>A</span></th><td>9×</td><td>36%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="building">
+          <img src="art/skyscraper.svg" width="170" height="200" alt="">
+          <table>
+            <caption>Skyscraper</caption>
+            <thead>
+              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><span>S</span></th><td>14×</td><td>31%</td></tr>
+              <tr><th scope="row"><span>SS</span></th><td>22×</td><td>29%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="building">
+          <img src="art/landmark.svg" width="170" height="200" alt="">
+          <table>
+            <caption>Landmark</caption>
+            <thead>
+              <tr><th scope="col">Tier</th><th scope="col">Rent</th><th scope="col">Bills</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><span>SSS</span></th><td>34×</td><td>25%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="tier-note">Each tier multiplies the lot’s base rent and book value. Bills are a percentage of rent before bonuses. They cover taxes, maintenance and the mortgage, plus extra maintenance and HOA fees for condos.</p>
+    </section>
+
     <section class="closing" aria-labelledby="closing-title">
       <img src="art/skier.svg" width="102" height="102" alt="">
       <h2 id="closing-title">Compound</h2>

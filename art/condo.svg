@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 200">
+  <g transform="translate(0 74)">
+  <path d="M9 89l76-34 76 34v7l-76 30L9 96Z" fill="#5ab99d"/>
+  <path d="M9 89l76-34 76 34-76 30Z" fill="#98df85"/>
+  </g>
+  <defs>
+    <g id="floor">
+      <path fill="#85d4e5" d="M44 0l41 16v22L44 22Z"/>
+      <path fill="#59a6cf" d="M85 16l41-16v22L85 38Z"/>
+      <path fill="#266888" d="M50 6l11 4v12l-11-4zm17 7 11 4v12l-11-4zm25 4 11-4v12l-11 4zm17-7 11-4v12l-11 4z"/>
+      <path fill="#fffbdc" d="M41 15l44 17 44-17v6L85 38 41 21Z"/>
+    </g>
+  </defs>
+  <path fill="#fff5ce" d="M44 139l41 16 41-16v24l-41 16-41-16Z"/>
+  <path fill="#32759a" d="M60 150l13 5v19l-13-5zm38 5 15-6v12l-15 6z"/>
+  <use href="#floor" y="118"/>
+  <use href="#floor" y="96"/>
+  <use href="#floor" y="74"/>
+  <path fill="#3387aa" d="M40 74l45 17 45-17v8L85 99 40 82Z"/>
+  <path fill="#d7f8fd" d="M40 74l45-17 45 17-45 18Z"/>
+  <path fill="#8fcdde" d="M52 74l33-12 33 12-33 12Z"/>
+  <path fill="#ff915f" d="M68 62l13 5v11l-13-5Z"/>
+  <path fill="#e46744" d="M81 67l15-5v11l-15 5Z"/>
+  <path fill="#ffe6b2" d="M68 62l15-5 13 5-15 5Z"/>
+  <g transform="translate(0 74)">
+  <path stroke="#906646" stroke-width="5" d="M135 69v22M34 74v18"/>
+  <ellipse cx="135" cy="56" rx="15" ry="23" fill="#36ac7d"/>
+  <ellipse cx="131" cy="50" rx="12" ry="18" fill="#70d582"/>
+  <ellipse cx="34" cy="69" rx="12" ry="18" fill="#32b27d"/>
+  <ellipse cx="31" cy="64" rx="10" ry="13" fill="#94df79"/>
+  </g>
+</svg>

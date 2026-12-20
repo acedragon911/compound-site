@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 200">
+  <g transform="translate(0 74)">
+  <path d="M9 89l76-34 76 34v7l-76 30L9 96Z" fill="#5ab99d"/>
+  <path d="M9 89l76-34 76 34-76 30Z" fill="#98df85"/>
+  </g>
+  <defs>
+    <g id="glass">
+      <path fill="#d6fbff" d="M56 0l8 3v10l-8-3zm12 5 11 4v10l-11-4z"/>
+      <path fill="#86d7f3" d="M91 9l11-4v10l-11 4zm15-6 8-3v10l-8 3z"/>
+    </g>
+  </defs>
+  <path fill="#4baed7" d="M50 54l35 14v110l-35-14Z"/>
+  <path fill="#2d78ac" d="M85 68l35-14v110l-35 14Z"/>
+  <use href="#glass" y="64"/>
+  <use href="#glass" y="80"/>
+  <use href="#glass" y="96"/>
+  <use href="#glass" y="112"/>
+  <use href="#glass" y="128"/>
+  <path fill="#255987" d="M62 147l13 5v22l-13-5z"/>
+  <path stroke="#ffdb71" stroke-width="4" d="M60 145l17 7"/>
+  <path fill="#e2fbff" d="M46 51l39-15 39 15-39 16Z"/>
+  <path fill="#88d6ea" d="M46 51l39 16 39-16v7L85 74 46 58Z"/>
+  <path fill="#3d8eba" d="M66 41l19 7 19-7v10l-19 8-19-8Z"/>
+  <path fill="#8ad7f1" d="M66 41l19-7 19 7-19 7Z"/>
+  <path stroke="#265889" stroke-width="4" d="M85 41V18"/>
+  <circle fill="#fe7552" cx="85" cy="18" r="4"/>
+  <g transform="translate(0 74)">
+  <path stroke="#906646" stroke-width="5" d="M135 69v22M34 74v18"/>
+  <ellipse cx="135" cy="56" rx="15" ry="23" fill="#36ac7d"/>
+  <ellipse cx="131" cy="50" rx="12" ry="18" fill="#70d582"/>
+  <ellipse cx="34" cy="69" rx="12" ry="18" fill="#32b27d"/>
+  <ellipse cx="31" cy="64" rx="10" ry="13" fill="#94df79"/>
+  </g>
+</svg>
